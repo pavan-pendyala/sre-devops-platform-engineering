@@ -1,0 +1,28 @@
+name: Lab task
+description: Track a hands-on learning lab
+title: "[LAB] "
+labels: ["lab", "learning"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What should this lab teach or prove?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Plan and resources
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence / notes
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: Lab is reproducible
+        - label: Failure/debugging case documented
+        - label: Notes committed and secrets removed

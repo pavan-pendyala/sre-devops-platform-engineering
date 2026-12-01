@@ -1,0 +1,27 @@
+name: Incident simulation
+description: Record a safe, disposable-environment failure exercise
+title: "[INCIDENT] "
+labels: ["incident", "simulation"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario and expected user impact
+    validations:
+      required: true
+  - type: textarea
+    id: timeline
+    attributes:
+      label: Timeline and detection
+  - type: textarea
+    id: diagnosis
+    attributes:
+      label: Evidence, hypotheses and diagnosis
+  - type: textarea
+    id: recovery
+    attributes:
+      label: Mitigation and recovery validation
+  - type: textarea
+    id: actions
+    attributes:
+      label: Follow-up actions
